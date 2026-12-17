@@ -63,7 +63,8 @@ PROGRAM :
 </html>
 
 OUTPUT:
-![Uploading Screenshot 2026-12-17 193605.png…]()
+<img width="1042" height="577" alt="Screenshot 2026-12-17 193605" src="https://github.com/user-attachments/assets/f512107c-9bb0-4b69-9f2d-744f45d42ebf" />
+
 
 RESULT:
 The program for designing a standard calculator using HTML, CSS, and JavaScript is executed successfully.
