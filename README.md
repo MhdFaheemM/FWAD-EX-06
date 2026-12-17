@@ -57,7 +57,7 @@ PROGRAM :
       <button class="equals" data-key="=">=</button>
     </div>
   </main>
-  <footer>Designed by SRIHARIVARSHAN</footer>
+  <footer>Designed by MOHAMED FAHEEM</footer>
   <script src="script.js"></script>
 </body>
 </html>
